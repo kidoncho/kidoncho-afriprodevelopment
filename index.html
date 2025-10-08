@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFRIPRO | Business & Project Solutions</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.js"></script>
+
+    <style>
+        /* A simple style for the jQuery UI Accordion to better match the theme */
+        .ui-accordion .ui-accordion-header {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            color: #111827;
+            font-weight: 600;
+        }
+        .ui-state-active, .ui-widget-content .ui-state-active {
+            background-color: #3b82f6; /* Blue-500 */
+            color: #ffffff;
+            border-color: #3b82f6;
+        }
+        .ui-accordion .ui-accordion-content {
+            background-color: #fafafa;
+            border-top: none;
+        }
+        .ui-corner-all, .ui-corner-top, .ui-corner-left, .ui-corner-tl {
+            border-radius: 0.5rem;
+        }
+        .ui-corner-all, .ui-corner-bottom, .ui-corner-right, .ui-corner-br {
+             border-radius: 0.5rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-700 font-sans">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-600">AFRIPRO</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#mission" class="text-gray-600 hover:text-blue-600">Mission</a>
+                <a href="#services" class="text-gray-600 hover:text-blue-600">Services</a>
+                <a href="#why-us" class="text-gray-600 hover:text-blue-600">Why Choose Us</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bg-blue-600 text-white">
+            <div class="container mx-auto px-6 py-20 text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">Your Growth, Our Mission</h1>
+                <p class="text-lg md:text-xl text-blue-100">Providing innovative, data-driven, and people-centered services.</p>
+            </div>
+        </section>
+
+        <section id="mission" class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl font-bold text-gray-800 mb-4">Our Mission</h2>
+                        <p class="text-lg leading-relaxed">To provide innovative, data-driven, and people-centered services that support business growth, project success, and organizational sustainability.</p>
+                    </div>
+                    <div>
+                        <h2 class="text-3xl font-bold text-gray-800 mb-4">Our Core Values</h2>
+                        <p class="mb-4 font-semibold">AFRIPRO believes in:</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <span class="text-blue-500 mr-3 mt-1">&#10003;</span> 
+                                <strong>Professionalism</strong>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-500 mr-3 mt-1">&#10003;</span> 
+                                <strong>Excellence</strong>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-500 mr-3 mt-1">&#10003;</span> 
+                                <strong>Integrity</strong>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-500 mr-3 mt-1">&#10003;</span> 
+                                <strong>Client-centered Approach</strong>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-16">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8">Our Services</h2>
+                <div class="max-w-2xl mx-auto bg-white p-8 rounded-lg shadow-lg text-left">
+                    <h3 class="text-2xl font-semibold text-blue-600 mb-4">Business Plans and Proposal Writing</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li>Crafting of comprehensive business plans</li>
+                        <li>Development of persuasive project proposals</li>
+                        <li>Development of strategic plans for institutions and projects</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-us" class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">Why Choose Us</h2>
+                <div id="accordion" class="max-w-4xl mx-auto">
+                    <h3>Client-Centered Approach</h3>
+                    <div>
+                        <p>We listen, understand, and tailor solutions that fit your unique needs.</p>
+                    </div>
+                    <h3>Experienced Team</h3>
+                    <div>
+                        <p>Our professionals bring years of hands-on expertise across sectors.</p>
+                    </div>
+                    <h3>Innovative Solutions</h3>
+                    <div>
+                        <p>We combine local knowledge with modern tools to deliver sustainable results.</p>
+                    </div>
+                    <h3>Integrity & Accountability</h3>
+                    <div>
+                        <p>We commit to transparency and deliver what we promise.</p>
+                    </div>
+                    <h3>Impact-Oriented</h3>
+                    <div>
+                        <p>Every project is designed to create long-term value for businesses and communities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-16">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-gray-800">Contact Us</h2>
+                    <p class="text-lg mt-2">Let’s Start the Conversation</p>
+                </div>
+                <div class="max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-lg grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Get in Touch</h3>
+                        <p class="mb-6">We’d love to hear from you. Reach out to learn how AFRIPRO can support your mission and goals.</p>
+                        <div class="space-y-4">
+                            <p><strong>Phone:</strong> <a href="tel:+255768834539" class="text-blue-600 hover:underline">+255 768 834 539</a></p>
+                            <p><strong>Email:</strong> <a href="mailto:afriprodevelopment@yahoo.com" class="text-blue-600 hover:underline">afriprodevelopment@yahoo.com</a></p>
+                            <p><strong>Location:</strong> Maktaba Board Building, Bibi Titi & Ali Hassan Mwinyi Street, Dar es Salaam, Tanzania.</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Business Hours</h3>
+                        <div class="space-y-2">
+                           <div class="flex justify-between">
+                               <span>Monday – Friday:</span>
+                               <span>8:00 AM – 5:00 PM</span>
+                           </div>
+                           <div class="flex justify-between">
+                               <span>Saturday – Sunday:</span>
+                               <span class="font-semibold text-red-600">Closed</span>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 AFRIPRO. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        $(function() {
+            $("#accordion").accordion({
+                heightStyle: "content", // Adjusts panel height to its content
+                collapsible: true,      // Allows all sections to be closed
+                active: false           // Start with all sections closed
+            });
+        });
+    </script>
+
+</body>
+</html>
