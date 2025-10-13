@@ -48,6 +48,15 @@
     <header class="bg-white shadow-md sticky top-0 z-50">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
             <a href="#" class="text-2xl font-bold" style="color: #A04466;">AFRIPRO</a>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-gray-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+
+            <!-- Desktop Menu -->
             <div class="hidden md:flex space-x-6">
                 <a href="#about" class="text-gray-600" style="transition: color 0.3s;" onmouseover="this.style.color='#A04466'" onmouseout="this.style.color=''">About Us</a>
                 <a href="#vision" class="text-gray-600" style="transition: color 0.3s;" onmouseover="this.style.color='#A04466'" onmouseout="this.style.color=''">Vision</a>
@@ -58,6 +67,19 @@
                 <a href="#contact" class="text-gray-600" style="transition: color 0.3s;" onmouseover="this.style.color='#A04466'" onmouseout="this.style.color=''">Contact</a>
             </div>
         </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <div class="container mx-auto px-6 py-4 flex flex-col space-y-4">
+                <a href="#about" class="text-gray-600 hover:text-gray-900 mobile-menu-link">About Us</a>
+                <a href="#vision" class="text-gray-600 hover:text-gray-900 mobile-menu-link">Vision</a>
+                <a href="#mission" class="text-gray-600 hover:text-gray-900 mobile-menu-link">Mission</a>
+                <a href="#services" class="text-gray-600 hover:text-gray-900 mobile-menu-link">Services</a>
+                <a href="#why-us" class="text-gray-600 hover:text-gray-900 mobile-menu-link">Why Choose Us</a>
+                <a href="#testimonials" class="text-gray-600 hover:text-gray-900 mobile-menu-link">Testimonials</a>
+                <a href="#contact" class="text-gray-600 hover:text-gray-900 mobile-menu-link">Contact</a>
+            </div>
+        </div>
     </header>
 
     <main>
@@ -467,6 +489,16 @@
                 heightStyle: "content", // Adjusts panel height to its content
                 collapsible: true,      // Allows all sections to be closed
                 active: false           // Start with all sections closed
+            });
+
+            // Mobile menu toggle
+            $('#mobile-menu-btn').on('click', function() {
+                $('#mobile-menu').toggleClass('hidden');
+            });
+
+            // Close mobile menu when a link is clicked
+            $('.mobile-menu-link').on('click', function() {
+                $('#mobile-menu').addClass('hidden');
             });
         });
     </script>
